@@ -1,0 +1,100 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #8C1007;
+}
+
+.container {
+    margin: 50px auto;
+    padding: 20px;
+    align-items: center;
+    max-width: 400px;
+    background-color: #660B05;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px #f1f1f1;
+}
+
+h1 {
+    text-align: center;
+    color: #FFF0C4;
+    margin: 0px;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-bottom: 2px solid #FFF0C4;
+}
+
+.inputContainer {
+    margin-bottom: 20px;
+
+}
+
+.inputContainer label {
+    display: block;
+    color: #FFF0C4;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 94%;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #660B05;
+    color: #FFF0C4;
+    border-color: #FFF0C4;
+    border-radius: 5px;
+}
+
+select {
+    width: 100%;
+}
+
+input:focus, select:focus {
+    outline: none;
+}
+
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+input::-webkit-input-placeholder {
+    color: #FFF0C4;
+    font-size: 13px;
+}
+
+.resultContainer {
+    border-top: 2px solid #FFF0C4;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.resultContainer .resultLabel,
+.resultContainer #tipAmount,
+.resultContainer #totalAmount,
+.resultContainer #amountPerPerson {
+
+    color: #f1f1f1;
+    font-size: 16px;
+}
+
+#calculateBtn {
+    padding: 10px 15px;
+    margin-top: 10px;
+    background-color: #FFF0C4;
+    color: #8C1007;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 0px 2px 10px #f1f1f1;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#calculateBtn:hover {
+    background-color: #8C1007;
+    color: #FFF0C4;
+}
